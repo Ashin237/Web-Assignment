@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+        }
+
+        /* Header */
+        .header {
+            background: #131921;
+            color: white;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            margin-right: 20px;
+        }
+
+        .search-bar {
+            flex: 1;
+            display: flex;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 3px 0 0 3px;
+        }
+
+        .search-btn {
+            background: #febd69;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 0 3px 3px 0;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: #232f3e;
+            padding: 10px;
+            color: white;
+        }
+
+        .navbar a {
+            margin-right: 20px;
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        /* Product Grid */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .product {
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            text-align: center;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .product img {
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+        }
+
+        .product h3 {
+            font-size: 18px;
+        }
+
+        .product .price {
+            color: #b12704;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .product button {
+            padding: 10px;
+            width: 100%;
+            background: #ffd814;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        /* Footer */
+        .footer {
+            background: #131921;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="logo">TrueBuy</div>
+
+        <div class="search-bar">
+            <input class="search-input" type="text" placeholder="Search products...">
+            <button class="search-btn">Search</button>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <a href="#">Home</a>
+        <a href="#">Electronics</a>
+        <a href="#">Fashion</a>
+        <a href="#">Mobiles</a>
+        <a href="#">Cart</a>
+    </div>
+
+    <!-- PRODUCT GRID -->
+    <div class="product-grid">
+
+        <div class="product">
+            <img src="https://i.pinimg.com/originals/f2/7f/14/f27f1478938591e46bad4bf5821b9141.png" alt="Product">
+            <h3>Shampoo</h3>
+            <p class="price">$99.99</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://cdn.shopify.com/s/files/1/0338/4872/1545/products/71awKYpDjML_f912537d-4f85-4b0f-ac55-9072396b2561_1200x1200.jpg?v=1599197356
+            "alt="Product">
+            <h3>Harry Potter:Book series</h3>
+            <p class="price">$149.99</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://c1.neweggimages.com/ProductImage/34-230-690-05.jpg" alt="Product">
+            <h3>Laptop</h3>
+            <p class="price">$79.99</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images-static.nykaa.com/media/catalog/product/c/2/c2d6268AGARO00000034.jpg" alt="Product">
+            <h3> AGARO Hair Dryer</h3>
+            <p class="price">$54.99</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://m.media-amazon.com/images/I/51qRp89vtAL.jpg" alt="product">
+            <h3>Simple Facewash</h3>
+            <p class="price">$125.65</p>
+            <button>Add to Cart</button>
+        </div>
+        
+        <div class="product">
+            <img src="https://m.media-amazon.com/images/I/71fc9HkoVAL.jpg" alt="product">
+            <h3> Kettle</h3>
+            <p class="price">$255.84</p>
+            <button>Add to Cart</button>
+        </div>
+        
+        <div class="product">
+            <img src="https://puls-img.chanel.com/1698323058100-1500x1600hpaxebannercontenttriojpg_1600x1500.jpg" alt="product">
+            <h3> Chanel Perfume</h3>
+            <p class="price">$228.61</p>
+            <button>Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://m.media-amazon.com/images/I/71vfrhmJ1SL.jpg" alt="product">
+                <h3> Mixer grinder 750 watt</h3>
+                <p class="price">$416.57</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.urbndata.com/is/image/Anthropologie/50777606_024_b2?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640" alt="product">
+                <h3> Platform Heels</h3>
+                <p class="price">$250.31</p>
+                <button> Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://www.milton.in/cdn/shop/files/gps_generated_cea15af6-715c-4021-b962-861eb27fa302.png?v=1736934569&width=1946" alt="product">
+                <h3> Milton Water Bottle</h3>
+                <p class="price">$65.84</p>
+                <button> Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://down-ph.img.susercontent.com/file/08085cc52cf96f9919c1329c7103bb53" alt="product">
+                <h3> Earrings </h3>
+                <p class="price">$49.65</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://m.media-amazon.com/images/I/61V2o9y2b7L._AC_.jpg" alt="product">
+                <h3>LED Study Lamp</h3>
+                <p class="price">$190</p>
+                <button> Add to Cart</button>
+            </div>
+    </div>
+      
+    <section id="register">
+    <h2>User Registration</h2>
+    <form onsubmit="return validateRegistrationForm()">
+      <input type="text" id="regName" placeholder="Full Name:"><br>
+      <input type="email" id="regEmail" placeholder="Email:"><br>
+      <input type="password" id="regPassword" placeholder="Password:"><br>
+      <input type="password" id="confirmPassword" placeholder="Confirm Password:"><br>
+      <button type="submit">Register</button><br>
+    </form>
+  </section><br> <br>
+
+  <section id="login">
+    <h2>User Login</h2>
+    <form onsubmit="return validateLoginForm()">
+      <input type="email" id="loginEmail" placeholder="Email"><br>
+      <input type="password" id="loginPassword" placeholder="Password"><br>
+      <button type="submit">Login</button><br>
+    </form>
+  </section><br> <br> 
+
+
+  <section id="wishlist">
+    <h2>Wishlist & Reviews</h2>
+    <textarea id="reviewText" placeholder="Write your review..."></textarea> <br>
+    <button onclick="submitReview()">Submit Review</button><br>
+  </section><br> <br>
+
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="return submitContactForm()">
+      <input type="text" id="contactName" placeholder="Your Name"><br>
+      <textarea id="contactMessage" placeholder="Your Message"></textarea><br>
+      <button type="submit">Send Message</button><br>
+    </form>
+  </section><br>
+
+
+
+
+    <!-- FOOTER -->
+    <div class="footer">
+        © 2025 True Buy  – All Rights Reserved
+    </div>
+
+</body>
+</html>
